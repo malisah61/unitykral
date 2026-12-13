@@ -79,6 +79,8 @@ jobs:
           UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
         with:
           testMode: editmode
+          # 6000.3.29f1 için sadece GameCI imaj sürümü 4 var; aksiyonun varsayılanı eski sürüm.
+          customImage: unityci/editor:ubuntu-6000.3.29f1-base-4
           githubToken: ${{ secrets.GITHUB_TOKEN }}
           checkName: Unity EditMode sonuçları
       - if: always()
@@ -118,6 +120,7 @@ jobs:
           UNITY_SERIAL: ${{ secrets.UNITY_SERIAL }}
         with:
           targetPlatform: Android
+          customImage: unityci/editor:ubuntu-6000.3.29f1-android-4
           buildName: NexusEternal
           buildMethod: NexusEternal.EditorTools.BuildScript.BuildAndroid
           androidExportType: androidPackage
