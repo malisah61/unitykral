@@ -81,8 +81,6 @@ jobs:
           testMode: editmode
           # 6000.3.29f1 için sadece GameCI imaj sürümü 4 var; aksiyonun varsayılanı eski sürüm.
           customImage: unityci/editor:ubuntu-6000.3.29f1-base-4
-          githubToken: ${{ secrets.GITHUB_TOKEN }}
-          checkName: Unity EditMode sonuçları
       - if: always()
         uses: actions/upload-artifact@v4
         with:

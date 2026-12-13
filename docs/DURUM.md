@@ -17,11 +17,10 @@
 
 ### Test
 - 21 NUnit testi (Core). Unity'siz CI işinde koşar.
-- Unity derlemesi ve APK: Unity lisans secret'ları eklenene kadar doğrulanamadı.
+- Unity derlemesi başarılı, Android APK (IL2CPP, ARM64) GitHub Actions ile üretildi (2026-12-13).
 
 ### Bilinen eksikler / riskler
 - Görseller primitive (kutu/küre) tabanlı prototip; gerçek modeller Faz 6'da.
-- Unity runtime kodu bu ortamda derlenemedi (bulutta Unity editörü yok) — ilk lisanslı CI çalışmasında kontrol edilecek.
 - Saati ileri alma hilesi sadece 8 saat sınırıyla sınırlanıyor (sunucu saati yok).
 - Ana menü ve ayarlar ekranı henüz yok (oyun doğrudan açılır).
 
