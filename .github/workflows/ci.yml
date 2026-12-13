@@ -64,6 +64,9 @@ jobs:
     needs: [license, core-tests]
     if: needs.license.outputs.available == 'true'
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write   # test-runner sonuçları "check" olarak yazar
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
